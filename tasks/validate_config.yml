@@ -1,8 +1,3 @@
-# SPDX-FileCopyrightText: 2023 Slavi Pantaleev
-# SPDX-FileCopyrightText: 2025 Suguru Hirahara
-#
-# SPDX-License-Identifier: AGPL-3.0-or-later
-
 ---
 - name: Fail if required Apprise API settings not defined
   ansible.builtin.fail:
